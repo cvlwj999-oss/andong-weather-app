@@ -1,0 +1,6 @@
+{
+  "name": "현장 체감온도 지도",
+  "description": "건설현장 및 사용자가 지정한 지역의 체감온도를 지도에서 확인하고 매시간 위험 알림을 제공하는 앱입니다.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
